@@ -1,0 +1,23 @@
+{
+  "name": "repo-preview-pipeline",
+  "version": "1.0.0",
+  "description": "Temporarily clone, build, and host a git repo via Docker + ngrok",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@ngrok/ngrok": "^1.4.1",
+    "dotenv": "^16.4.5",
+    "execa": "^9.5.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "fs-extra": "^11.2.0",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
